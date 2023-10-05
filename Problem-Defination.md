@@ -19,9 +19,9 @@
           Table 2: Observation from a literature survey
 |SI.No |Observation from Surveys|Requirements|
 |-----|------------------------|-------------|
-|1|
-|2|
-|3|
+|1|weight of machine|it should be transportable
+|2|cost|machine should be built with minimum budget
+|3|materials to be used|materials used to built ,must be non toxic and light weight
 |4|
 |5|
 |6|
