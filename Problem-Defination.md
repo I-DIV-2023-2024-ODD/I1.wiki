@@ -33,7 +33,8 @@ Step 1: Prepare a list of design objectives
 |3|button|
 |4|portability|
 
-### Problem definition version 1.1 :-the trash collector and compressor must be semiautomatic should contain dynamic compressor. the trash collector must be button. trash collector and compressor should be portable .
+### Problem definition version 1.1 :-
+the trash collector and compressor must be semiautomatic should contain dynamic compressor. the trash collector must be button. trash collector and compressor should be portable .
 
 
 ## 1.4 Identify constraints
