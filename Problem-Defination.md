@@ -1,5 +1,5 @@
 ## Need statement:
-Trash Collector and Compressor
+"design and build a highly efficient trash collection and compaction system that stream lines waste management,reduces landfill usage ,and minimizes environmental impact"
 ### 1.1 Question and answer
                  Table 1: Questions and answers
 |SI.No|Questions|Answer|Objective/Function/Constraint|
@@ -41,6 +41,7 @@ Step 1: Prepare a list of design objectives
 |4|portability|
 
 ### Problem definition version 1.1 :-
+
 
 ## 1.4 Identify constraints
 Step 1: Prepare a list of design constraints
