@@ -22,13 +22,8 @@
 |1|weight of machine|it should be transportable
 |2|cost|machine should be built with minimum budget
 |3|materials to be used|materials used to built ,must be non toxic and light weight
-|4|
-|5|
-|6|
-|7|
-|8|
-|9|
-|10|
+
+
 ### 1.3 Identifying Client's Objectives
 Step 1: Prepare a list of design objectives
 
