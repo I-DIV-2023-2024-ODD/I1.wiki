@@ -40,7 +40,7 @@ Step 1: Prepare a list of design objectives
 |3|button|
 |4|portability|
 
-### Problem definition version 1.1 :-
+### Problem definition version 1.1 :-the trash collector and compressor must be semiautomatic should contain dynamic compressor. the trash collector must be button. trash collector and compressor should be portable .
 
 
 ## 1.4 Identify constraints
@@ -55,7 +55,9 @@ Step 1: Prepare a list of design constraints
 |4|2,000|
 |5|quantity|
 
-###  Problem definition version 1.2 :-
+###  Problem definition version 1.2 :
+
+size of the machine should be 6 to 7 inches from width and 7 to 8 inches height. the machine should collect upto 2kg. and budget around 2,000. we needed 5 machines.duration of the machine is 5 hours.
 
 ## 1.5 Establish Functions
 Step 1: Prepare a list of design functions
@@ -69,5 +71,6 @@ Step 1: Prepare a list of design functions
 
 
 ## Problem definition version 1.3 :-
+a trash collector and compressor must be semiautomatic, should contain dynamic compressor.with button system and should be portable.size of the machine should be 6 to 7 inches from width and 7 to 8 inches height. should collect upto 2 kg of trash , and the budget around 2,000. and we needed 5 all the machines should run on battery with duration of 1 hours and the machines are used to clean the area.
 
 
