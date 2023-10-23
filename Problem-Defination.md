@@ -4,17 +4,17 @@
                  Table 1: Questions and answers
 |SI.No|Questions|Answer|Objective/Function/Constraint|
 |------|------|--------|-----------------------------|
-|1| How much size will collector and compressor acquire?|width of 6 to 7  inches and height 7 to 8 inches|constraints| 
-|2|What is the capacity of Machine?|2  kg|constraints|
-|3|Does Machine should run on battery or power supply?|battery|function|
-|4|Do you want machine to be automatic or semi automatic?|semiautomatic|objective|
-|5|What is the durability of battery?|1 hours|constraints|
-|6|Which type of compress is needed in machine?|dynamic|objective|
-|7|What is Budget?|around 2,000|constraints|
-|8|Do you want touch screen or button system?|button|objective|
-|9|what number of machines are needed?|5|constraints|
-|10|In which areas do you want to use machine like road homes or garden?|home|function|
-|11|Do you want machine to be movable?|yes|objective|
+|1|Hey! I'm interested in designing a trash segregator for my home.|That's a great initiative! To design an efficient trash segregator|constraints| 
+|2|What materials should we use for durability and easy cleaning?|For durability, you might want to consider using materials like stainless steel or high-quality plastics.|constraints|
+|3|How many compartments should the segregator have, and what should they be for?|The number of compartments depends on your specific needs. Typically, a segregator has separate compartments for recyclables (plastic, paper, glass, etc.) and non-recyclables (general waste). You might also consider a third compartment for organic waste, like food scraps, to support composting.|function|
+|4|What about capacity? How much waste should each compartment hold?|The capacity depends on the size of your household and how often you plan to empty the segregator|objective|
+|5|Is there a way to integrate technology, like sensors or apps, for a smart trash segregator?|Absolutely! You can integrate sensors to detect when a compartment is full, and it can notify you through a mobile app or using the code uploaded to aurdino.|constraints|
+|6||||
+|7||||
+|8||||
+|9||||
+|10||||
+|11||||
 ### 1.2 Basic Survey and Requirements
           Table 2: Observation from a literature survey
 |SI.No |Observation from Surveys|Requirements|
