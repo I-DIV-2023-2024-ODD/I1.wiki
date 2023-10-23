@@ -15,6 +15,14 @@
 |9||||
 |10||||
 |11||||
+|12||||
+|13||||
+|14||||
+|15||||
+|16||||
+|17||||
+|18||||
+
 ### 1.2 Basic Survey and Requirements
           Table 2: Observation from a literature survey
 |SI.No |Observation from Surveys|Requirements|
