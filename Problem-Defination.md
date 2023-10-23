@@ -4,7 +4,14 @@
                  Table 1: Questions and answers
 |SI.No|Questions|Answer|Objective/Function/Constraint|
 |------|------|--------|-----------------------------|
-|1|Hey! I'm interested in designing a trash segregator for my home.|That's a great initiative! To design an efficient trash segregator|......| 
+|1|What specific features or functionalities are you looking for in the trash collector?|We want a trash collector that can efficiently segregate different types of waste,
+ such as recyclables, organic waste, and non-recyclable materials. It should also be user-friendly and easy to maintain.| |
+|2|What's your approach to achieving this?|To achieve efficient segregation, we'll need sensors and sorting mechanisms within the collector.| |
+||How would you like the waste to be sorted? Should it 
+be done automatically or with some manual input from users?
+|We prefer automated sorting as much as possible, but there should also be an 
+option for users to manually designate the type of waste in case the system
+ makes a mistake.|
 |2|What materials should we use for durability and easy cleaning?|For durability, you might want to consider using materials like stainless steel or high-quality plastics.|Objective|
 |3|How many compartments should the segregator have, and what should they be for?|The number of compartments depends on your specific needs. Typically, a segregator has separate compartments for recyclables (plastic, paper, glass, etc.) and non-recyclables (general waste). You might also consider a third compartment for organic waste, like food scraps, to support composting.|Objective|
 |4|What about capacity? How much waste should each compartment hold?|The capacity depends on the size of your household and how often you plan to empty the segregator|Constraints|
