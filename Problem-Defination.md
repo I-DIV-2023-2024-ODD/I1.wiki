@@ -10,7 +10,7 @@
 |4|What about capacity? How much waste should each compartment hold?|The capacity depends on the size of your household and how often you plan to empty the segregator||
 |5|Is there a way to integrate technology, like sensors or apps, for a smart trash segregator?|Absolutely! You can integrate sensors to detect when a compartment is full, and it can notify you through a mobile app or using the code uploaded to aurdino.||
 |6|Does the machine work on power supply or the battery?|Machine works with the working of DC motor by the direct power supply.||
-|7||||
+|7|Is machine to be designed Fully automatic or Semi automatic?|Trash should be put in the machine manually and separation of trash will be automatic.||
 |8||||
 |9||||
 |10||||
