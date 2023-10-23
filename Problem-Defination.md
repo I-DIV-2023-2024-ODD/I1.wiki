@@ -1,5 +1,5 @@
 ## Need statement:
-"design and build a highly efficient trash collection and compaction system that stream lines waste management,reduces landfill usage ,and minimizes environmental impact"
+"Design a reliable and efficient trash segregator to help me better manage my household waste. I need a system that can easily separate recyclables from non-recyclables, reduce the amount of waste going to landfills, and ultimately contribute to a more sustainable lifestyle."
 ### 1.1 Question and answer
                  Table 1: Questions and answers
 |SI.No|Questions|Answer|Objective/Function/Constraint|
