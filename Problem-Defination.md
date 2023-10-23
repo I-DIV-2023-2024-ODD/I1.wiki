@@ -4,7 +4,7 @@
                  Table 1: Questions and answers
 |SI.No|Questions|Answer|Objective/Function/Constraint|
 |------|------|--------|-----------------------------|
-|1|Hey! I'm interested in designing a trash segregator for my home.|That's a great initiative! To design an efficient trash segregator|| 
+|1|Hey! I'm interested in designing a trash segregator for my home.|That's a great initiative! To design an efficient trash segregator|......| 
 |2|What materials should we use for durability and easy cleaning?|For durability, you might want to consider using materials like stainless steel or high-quality plastics.|Objective|
 |3|How many compartments should the segregator have, and what should they be for?|The number of compartments depends on your specific needs. Typically, a segregator has separate compartments for recyclables (plastic, paper, glass, etc.) and non-recyclables (general waste). You might also consider a third compartment for organic waste, like food scraps, to support composting.|Objective|
 |4|What about capacity? How much waste should each compartment hold?|The capacity depends on the size of your household and how often you plan to empty the segregator|Constraints|
