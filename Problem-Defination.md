@@ -18,17 +18,8 @@
 |12|Can you integrate any smart features for data tracking and reporting to help us optimize waste management?|Absolutely. We can include sensors and data collection capabilities to track waste generation and collection efficiency. |
 |13|Is there a specific budget or timeline for this project that we should be aware of?|We have a budget in mind and would like to have a prototype within 6 months. After that, we can discuss scaling up production.|  |
 |14|What's your experience with similar projects, and can you provide references?|We have experience in waste management technology, and I can certainly provide references for your peace of mind.||
-|15|Is there anything else you'd like to discuss or any additional requirements for the trash collector?|I think we've covered the major points for now. I look forward 
-to seeing your design proposal. ||
-|10||||
-|11||||
-|12||||
-|13||||
-|14||||
-|15||||
-|16||||
-|17||||
-|18||||
+|15|Is there anything else you'd like to discuss or any additional requirements for the trash collector?|I think we've covered the major points for now. I look forward to seeing your design proposal. ||
+
 
 ### 1.2 Basic Survey and Requirements
           Table 2: Observation from a literature survey
