@@ -7,7 +7,7 @@
 |1|Hey! I'm interested in designing a trash segregator for my home.|That's a great initiative! To design an efficient trash segregator|| 
 |2|What materials should we use for durability and easy cleaning?|For durability, you might want to consider using materials like stainless steel or high-quality plastics.|Objective|
 |3|How many compartments should the segregator have, and what should they be for?|The number of compartments depends on your specific needs. Typically, a segregator has separate compartments for recyclables (plastic, paper, glass, etc.) and non-recyclables (general waste). You might also consider a third compartment for organic waste, like food scraps, to support composting.|Objective|
-|4|What about capacity? How much waste should each compartment hold?|The capacity depends on the size of your household and how often you plan to empty the segregator||
+|4|What about capacity? How much waste should each compartment hold?|The capacity depends on the size of your household and how often you plan to empty the segregator|Constraints|
 |5|Is there a way to integrate technology, like sensors or apps, for a smart trash segregator?|Absolutely! You can integrate sensors to detect when a compartment is full, and it can notify you through a mobile app or using the code uploaded to aurdino.||
 |6|Does the machine work on power supply or the battery?|Machine works with the working of DC motor by the direct power supply.||
 |7|Is machine to be designed Fully automatic or Semi automatic?|Trash should be put in the machine manually and separation of trash will be automatic.||
@@ -43,11 +43,11 @@ Step 1: Prepare a list of design constraints
       Table 4: Identified Constraints
 |SI.No|Constraints|
 |----|------------|
-|1|size|
-|2|capacity|
-|3|1 hours|
-|4|2,000|
-|5|quantity|
+|1|Capacity|
+|2||
+|3||
+|4||
+|5||
 
 ###  Problem definition version 1.2 :
 
