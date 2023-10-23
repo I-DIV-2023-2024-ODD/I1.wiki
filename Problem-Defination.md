@@ -5,7 +5,7 @@
 |SI.No|Questions|Answer|Objective/Function/Constraint|
 |------|------|--------|-----------------------------|
 |1|Hey! I'm interested in designing a trash segregator for my home.|That's a great initiative! To design an efficient trash segregator|| 
-|2|What materials should we use for durability and easy cleaning?|For durability, you might want to consider using materials like stainless steel or high-quality plastics.||
+|2|What materials should we use for durability and easy cleaning?|For durability, you might want to consider using materials like stainless steel or high-quality plastics.|Objective|
 |3|How many compartments should the segregator have, and what should they be for?|The number of compartments depends on your specific needs. Typically, a segregator has separate compartments for recyclables (plastic, paper, glass, etc.) and non-recyclables (general waste). You might also consider a third compartment for organic waste, like food scraps, to support composting.||
 |4|What about capacity? How much waste should each compartment hold?|The capacity depends on the size of your household and how often you plan to empty the segregator||
 |5|Is there a way to integrate technology, like sensors or apps, for a smart trash segregator?|Absolutely! You can integrate sensors to detect when a compartment is full, and it can notify you through a mobile app or using the code uploaded to aurdino.||
@@ -28,10 +28,10 @@ Step 1: Prepare a list of design objectives
            Table 3: Objectives identified
 |SI.No|Objectives|
 |-----|---------|
-|1|semiautomatic|
-|2|dynamic|
-|3|button|
-|4|portability|
+|1|Material used for body|
+|2||
+|3||
+|4||
 
 ### Problem definition version 1.1 :-
 the trash collector and compressor must be semiautomatic should contain dynamic compressor. the trash collector must be button. trash collector and compressor should be portable .
