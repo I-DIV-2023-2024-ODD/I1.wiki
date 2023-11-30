@@ -6,12 +6,12 @@
 
 ### Calculations
 
-Power consumption = 24 W
+Power consumption = 19 W
 
-Total Usage in a day = 24 W x 5 h = 120 Wh = 0.12 Kwh
+Total Usage in a day = 19 W x 5 h = 95 Wh = 0.095 Kwh
 
-Yearly Usage = 0.12 Kwh x 300 days = 36 Kwh
+Yearly Usage = 0.095 Kwh x 300 days = 28.5 Kwh
 
-Yearly Money spent = 36 Kwh x Rs 6 = Rs 216
+Yearly Money spent = 28.5 Kwh x Rs 6 = Rs 171
 
-**Carbon Emission Calculation** =  36 kWh × 0.85 kgCO₂/kWh = 30.6 kg of CO₂
+**Carbon Emission Calculation** =  28.5 kWh × 0.85 kgCO₂/kWh = 24.23 kg of CO₂
