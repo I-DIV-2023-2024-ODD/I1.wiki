@@ -7,7 +7,7 @@
 ### Calculations
 
 Power consumption = 19 W
-
+.
 Total Usage in a day = 19 W x 5 h = 95 Wh = 0.095 Kwh
 
 Yearly Usage = 0.095 Kwh x 300 days = 28.5 Kwh
