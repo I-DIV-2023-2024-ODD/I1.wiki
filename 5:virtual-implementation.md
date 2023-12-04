@@ -1,5 +1,5 @@
 # 3D Model
-Note:The dimensions of the machine parts are in "mm"
+
 |SI.No|View|
 |-----|----|
 |1|Machine Main View|
