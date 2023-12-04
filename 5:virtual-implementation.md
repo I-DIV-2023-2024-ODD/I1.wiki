@@ -8,3 +8,15 @@ Note:The dimensions of the machine parts are in "mm"
 |4|Machine Left View|
 |5|Machine Right View|
 |6|Free View|
+
+
+## Machine Main View
+
+
+
+
+
+
+
+
+
