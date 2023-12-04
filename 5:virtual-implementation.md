@@ -1,4 +1,4 @@
-# 3D Model
+# 3D Model-Trash segregator
 
 |SI.No|View|
 |-----|----|
